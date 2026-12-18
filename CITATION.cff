@@ -2,16 +2,23 @@ cff-version: 1.2.0
 message: "If you use this software or Source Data, please cite this release and the associated manuscript."
 title: "WGPE code and Source Data"
 type: software
-version: "v1.1.0-dev"
+version: "2.1.0"
+doi: "10.5281/zenodo.24822253"
+url: "https://doi.org/10.5281/zenodo.24822253"
 authors:
-  - family-names: "Sun"
-    given-names: "Ke"
+  - family-names: "Lv"
+    given-names: "Da"
+    email: "ld2897467442@163.com"
+    affiliation: "State Key Laboratory of Regional Environment and Sustainability, School of Environment, Beijing Normal University, Beijing 100875, China"
 abstract: "Code and compact Source Data supporting the manuscript 'Global moistening accompanies an upward shift in the atmospheric water-vapour centroid'."
 license: MIT
 preferred-citation:
   type: article
   title: "Global moistening accompanies an upward shift in the atmospheric water-vapour centroid"
   authors:
-    - family-names: "Sun"
-      given-names: "Ke"
-  notes: "Unpublished manuscript; development snapshot based on v1.0.0."
+    - family-names: "Lv"
+      given-names: "Da"
+      email: "ld2897467442@163.com"
+      affiliation: "State Key Laboratory of Regional Environment and Sustainability, School of Environment, Beijing Normal University, Beijing 100875, China"
+  journal: "Climate Dynamics"
+  notes: "Climate Dynamics (v2.1.0); Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24822253."
